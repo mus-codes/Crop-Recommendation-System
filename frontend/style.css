@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eaf5ea;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #4CAF50;
+    margin-bottom: 20px;
+}
+
+.mode-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.mode-btn {
+    flex: 1;
+    padding: 10px 15px;
+    margin: 0 5px;
+    background: #f2f2f2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.mode-btn.active {
+    background: #4CAF50;
+    color: white;
+}
+
+.mode-btn:hover {
+    background: #45a049;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 3px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button.submit-btn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button.submit-btn:hover {
+    background: #45a049;
+}
+
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e7f3e7;
+    border-left: 5px solid #4CAF50;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+@media(max-width:480px) {
+    .container {
+        margin: 15px;
+        padding: 15px;
+    }
+}
